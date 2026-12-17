@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+# Organisation default (kahlali/.github): used by repositories that have no issue templates of their own.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/kahlali/.github/blob/main/SECURITY.md
+    about: Please do not open a public issue. Read SECURITY.md for how to report privately.
+  - name: Ask a question
+    url: https://github.com/kahlali/kahlali-container/discussions/categories/q-a
+    about: Questions about every Kahlali repository go to Discussions (Q&A).
+  - name: Support options / 支援方式
+    url: https://github.com/kahlali/.github/blob/main/SUPPORT.md
+    about: What to expect, and where bugs, questions and security reports go.
