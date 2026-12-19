@@ -6,10 +6,10 @@
 
 ## 通報漏洞
 
-請**不要**開公開 issue，改用：
+請**不要**開公開 issue，改用私下通報：
 
-- GitHub 私密漏洞通報（受影響 repo 的 Security 分頁 →「Report a vulnerability」），或
-- 寫信到 **security@kahlali.org**。目前沒有公開 PGP 金鑰；需要加密通訊的話，先寄一封不含細節的信告知，我們再安排。
+- **優先：**GitHub 私密漏洞通報（受影響 repo 的 Security 分頁 →「Report a vulnerability」）。
+- **沒有用 GitHub 的話：**寫信到 **security@kahlali.org**。目前沒有公開 PGP 金鑰；需要加密通訊的話，先寄一封不含細節的信告知，我們再安排。
 
 請附上 repo、使用的版本（release tag 或 commit）、建置或執行方式、重現步驟與影響。**不要附密碼、私鑰或 token。**
 

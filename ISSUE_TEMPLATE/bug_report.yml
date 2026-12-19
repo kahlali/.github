@@ -3,7 +3,7 @@
 # kahlali-container has its own container-specific bug form.
 name: Bug report
 description: Something in a Kahlali repository (SDK, sample app, porting kit, tools) does not work as documented.
-labels: ["bug", "needs-info"]
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
